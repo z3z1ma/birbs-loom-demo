@@ -1,0 +1,138 @@
+{
+  "desktop": {
+    "title": "Stage one field outing from the map.",
+    "groupingHeading": "Loaded-sample grouping",
+    "caveatsVisible": true,
+    "sourcePostureVisible": true,
+    "partialNotes": [],
+    "apiStatus": [
+      200
+    ]
+  },
+  "mobile": {
+    "groupingControlVisible": true,
+    "recentFilterVisible": true,
+    "mapVisible": true
+  },
+  "interactions": {
+    "datasetGroupingVisible": "Loaded-sample grouping\nDataset bucket\nGROUP LOADED RECORDS BY\nSeason\nMonth\nBasis of record\nGBIF dataset key\nIssue flags\n50c9509d-22c7-4a22-a47d-8c48425ef4a7\n177\n8a863029-f435-446a-821e-275f4f641165\n3",
+    "issueGroupingVisible": "Loaded-sample grouping\nQuality flags\nGROUP LOADED RECORDS BY\nSeason\nMonth\nBasis of record\nGBIF dataset key\nIssue flags\nNo listed issues\n3\nContinent derived from coordinates\n177\nTaxon id not found\n177\nCoordinate rounded\n164\nTaxon match higherrank\n1",
+    "filteredTableText": "Recent records around the staged point\nLoaded GBIF sample\nFILTER RECENT LOADED RECORDS\nAll recent loaded records\nHuman observations\nRecords with listed issues\nRecords without listed issues\n\nFiltering applies only to the 16 recent loaded records shown here.\n\nDATE\tSPECIES\tLOCATION\tBASIS\tLICENSE\tISSUES\n2026-02-28\tAphelocoma wollweberi\tArizona\tHUMAN_OBSERVATION\tCC by/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-28\tZonotrichia leucophrys\tArizona\tHUMAN_OBSERVATION\tCC by-nc/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-28\tDryobates scalaris\tArizona\tHUMAN_OBSERVATION\tCC by-nc/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-26\tColaptes auratus\tArizona\tHUMAN_OBSERVATION\tCC by/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-26\tMeleagris gallopavo\tArizona\tHUMAN_OBSERVATION\tCC by-nc/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-26\tZenaida asiatica\tArizona\tHUMAN_OBSERVATION\tCC by/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-26\tHaemorhous mexicanus\tArizona\tHUMAN_OBSERVATION\tCC by/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-26\tTurdus migratorius\tArizona\tHUMAN_OBSERVATION\tCC by-nc/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-26\tMelanerpes formicivorus\tArizona\tHUMAN_OBSERVATION\tCC by-nc/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-26\tCynanthus latirostris\tArizona\tHUMAN_OBSERVATION\tCC by/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-26\tMergus merganser\tArizona\tHUMAN_OBSERVATION\tCC by/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-26\tAuriparus flaviceps\tArizona\tHUMAN_OBSERVATION\tCC by/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND\n2026-02-26\tCardinalis sinuatus\tArizona\tHUMAN_OBSERVATION\tCC by/4.0\tCOORDINATE_ROUNDED, CONTINENT_DERIVED_FROM_COORDINATES, TAXON_ID_NOT_FOUND"
+  },
+  "console": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+    },
+    {
+      "type": "warning",
+      "text": "Expected value to be of type number, but found null instead."
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()"
+    },
+    {
+      "type": "warning",
+      "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0030 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+    },
+    {
+      "type": "warning",
+      "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0031 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+    },
+    {
+      "type": "warning",
+      "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0032 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+    },
+    {
+      "type": "warning",
+      "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0033 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+    },
+    {
+      "type": "warning",
+      "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0034 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+    },
+    {
+      "type": "warning",
+      "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0035 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+    },
+    {
+      "type": "warning",
+      "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0036 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+    },
+    {
+      "type": "warning",
+      "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0038 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+    },
+    {
+      "type": "warning",
+      "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0039 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+    }
+  ],
+  "network": [
+    {
+      "url": "http://localhost:3012/api/analytics?lat=31.5280&lon=-110.7754&radiusKm=25&from=2026-02-11&to=2026-05-12&limit=180",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3012/api/routing?costing=pedestrian&fromLat=31.528&fromLon=-110.7754&toLat=31.539&toLon=-110.7574",
+      "status": 503
+    },
+    {
+      "url": "https://tiles.openfreemap.org/styles/liberty",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/sprites/ofm_f384/ofm.json",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/sprites/ofm_f384/ofm.png",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260506_001001_pt/8/49/103.pbf",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260506_001001_pt/8/49/104.pbf",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260506_001001_pt/8/48/104.pbf",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/planet/20260506_001001_pt/8/48/103.pbf",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/512-767.pbf",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/512-767.pbf",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/0-255.pbf",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/0-255.pbf",
+      "status": 200
+    },
+    {
+      "url": "https://tiles.openfreemap.org/fonts/Open%20Sans%20Regular,Arial%20Unicode%20MS%20Regular/0-255.pbf",
+      "status": 404
+    }
+  ]
+}

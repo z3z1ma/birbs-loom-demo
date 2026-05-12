@@ -1,0 +1,315 @@
+[
+  {
+    "name": "desktop-map",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "observation": {
+      "title": "Birbs | Sonoita Creek Trip Briefing",
+      "mapCanvas": true,
+      "mapFallback": null,
+      "routePanel": "Routing boundaryRoute-unconfigured planning stateSet server-side VALHALLA_URL to an Arizona Valhalla service to enable route context.",
+      "legend": [
+        "Selected expedition point",
+        "Analyzed radius and boundary",
+        "GBIF occurrence cluster",
+        "Top-species occurrence",
+        "Recent loaded occurrence",
+        "NOAA daylight/weather cue"
+      ],
+      "statusChips": [
+        "Selected point31.5280, -110.7754",
+        "Analyzed area25 km radius",
+        "Observations180 mapped",
+        "Daylight13.7 hrs"
+      ],
+      "cardText": "Expedition RadarField map layersGBIF records are mapped as occurrence evidence, not abundance. Click the map to stage a different point, then run analytics to refresh the public-data scan.Selected point31.5280, -110.7754Analyzed area25 km radiusObservations180 mappedDaylight13.7 hrsOpenFreeMap, OpenStreetMap contributors, GBIF, NOAA Weather.gov | OpenFreeMap © OpenMapTiles Data from OpenStreetMapRouting boundaryRoute-unconfigured planning stateSet server-side VALHALLA_URL to an Arizona Valhalla service to enable route context.Selected expedition pointAnalyzed radius and boundaryGBIF occurrence clusterTop-species occurrenceRecent loaded occurrenceNOAA daylight/weather cueOpenFreeMap public style URL: https://tiles.openfreemap.org/styles/liberty. No API key is used; public map service availability has no SLA.Route cues are planning context only. They are not turn-by-turn routing, trail gui",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    "events": [
+      {
+        "type": "response",
+        "status": 200,
+        "url": "http://localhost:3010/api/analytics?lat=31.5280&lon=-110.7754&radiusKm=25&from=2026-02-11&to=2026-05-12&limit=180"
+      },
+      {
+        "type": "console",
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      },
+      {
+        "type": "response",
+        "status": 503,
+        "url": "http://localhost:3010/api/routing?costing=pedestrian&fromLat=31.528&fromLon=-110.7754&toLat=31.539&toLon=-110.7574"
+      },
+      {
+        "type": "console",
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/styles/liberty"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/sprites/ofm_f384/ofm.png"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/sprites/ofm_f384/ofm.json"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/planet"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/planet/20260506_001001_pt/8/48/104.pbf"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/planet/20260506_001001_pt/8/49/104.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Expected value to be of type number, but found null instead."
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/0-255.pbf"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/0-255.pbf"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/512-767.pbf"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/512-767.pbf"
+      },
+      {
+        "type": "response",
+        "status": 404,
+        "url": "https://tiles.openfreemap.org/fonts/Open%20Sans%20Regular,Arial%20Unicode%20MS%20Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 ()"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0030 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0031 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0032 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0033 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0034 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0035 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0036 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0038 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0039 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      }
+    ]
+  },
+  {
+    "name": "mobile-map",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "observation": {
+      "title": "Birbs | Sonoita Creek Trip Briefing",
+      "mapCanvas": true,
+      "mapFallback": null,
+      "routePanel": "Routing boundaryRoute-unconfigured planning stateSet server-side VALHALLA_URL to an Arizona Valhalla service to enable route context.",
+      "legend": [
+        "Selected expedition point",
+        "Analyzed radius and boundary",
+        "GBIF occurrence cluster",
+        "Top-species occurrence",
+        "Recent loaded occurrence",
+        "NOAA daylight/weather cue"
+      ],
+      "statusChips": [
+        "Selected point31.5280, -110.7754",
+        "Analyzed area25 km radius",
+        "Observations180 mapped",
+        "Daylight13.7 hrs"
+      ],
+      "cardText": "Expedition RadarField map layersGBIF records are mapped as occurrence evidence, not abundance. Click the map to stage a different point, then run analytics to refresh the public-data scan.Selected point31.5280, -110.7754Analyzed area25 km radiusObservations180 mappedDaylight13.7 hrsOpenFreeMap, OpenStreetMap contributors, GBIF, NOAA Weather.gov | OpenFreeMap © OpenMapTiles Data from OpenStreetMapRouting boundaryRoute-unconfigured planning stateSet server-side VALHALLA_URL to an Arizona Valhalla service to enable route context.Selected expedition pointAnalyzed radius and boundaryGBIF occurrence clusterTop-species occurrenceRecent loaded occurrenceNOAA daylight/weather cueOpenFreeMap public style URL: https://tiles.openfreemap.org/styles/liberty. No API key is used; public map service availability has no SLA.Route cues are planning context only. They are not turn-by-turn routing, trail gui",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      }
+    },
+    "events": [
+      {
+        "type": "response",
+        "status": 200,
+        "url": "http://localhost:3010/api/analytics?lat=31.5280&lon=-110.7754&radiusKm=25&from=2026-02-11&to=2026-05-12&limit=180"
+      },
+      {
+        "type": "response",
+        "status": 503,
+        "url": "http://localhost:3010/api/routing?costing=pedestrian&fromLat=31.528&fromLon=-110.7754&toLat=31.539&toLon=-110.7574"
+      },
+      {
+        "type": "console",
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/styles/liberty"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/planet"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/sprites/ofm_f384/ofm.png"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/sprites/ofm_f384/ofm.json"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/planet/20260506_001001_pt/8/49/104.pbf"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/0-255.pbf"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/512-767.pbf"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/0-255.pbf"
+      },
+      {
+        "type": "response",
+        "status": 200,
+        "url": "https://tiles.openfreemap.org/fonts/Noto%20Sans%20Italic/512-767.pbf"
+      },
+      {
+        "type": "response",
+        "status": 404,
+        "url": "https://tiles.openfreemap.org/fonts/Open%20Sans%20Regular,Arial%20Unicode%20MS%20Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 ()"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0030 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0031 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0032 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0033 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0034 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0035 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0036 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0038 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      },
+      {
+        "type": "console",
+        "level": "warning",
+        "text": "Unable to load glyph range 0, 0-255. Rendering codepoint U+0039 locally instead. Error: AJAXError:  (404): https://tiles.openfreemap.org/fonts/Open Sans Regular,Arial Unicode MS Regular/0-255.pbf"
+      }
+    ]
+  }
+]
